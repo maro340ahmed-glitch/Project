@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+     <style>
+    body {
+      background-color: #0b3949; /* لون خلفية هادي */
+      font-family: Arial, sans-serif;
+    }
+  </style>
+  <title> Log_In</title>
+  <script>
+    function checkLogin() {
+      var username = document.getElementById("username").value;
+      var password = document.getElementById("password").value;
+
+      // بيانات الدخول اللي انت محددها
+      if (username == "marwan" && password == "1234") {
+        window.location.href = "Maro.html"; // الصفحة اللي هيروح لها
+      } else {
+        alert("username or passward is false ");
+      }
+    }
+  </script>
+</head>
+<body>
+    <center>
+  <h2 style="color: rgb(220, 210, 214);">Log in</h2>
+  <input type="text" id="username" placeholder="username"><br><br>
+  <input type="password" id="password" placeholder="passward"><br><br>
+  <button style="background-color: rgb(52, 104, 163); color: white;"
+ onclick="checkLogin()">Log in</button>
+ </center>
+</body>
+</html>
